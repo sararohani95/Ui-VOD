@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سینما آنلاین| تماشای فیلم وسریال</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="navbar">
+                <button  class="navbar-menu-btn"> 
+                    <span class="one"></span>
+                    <span class="tow"></span>
+                    <span class="three"></span>
+                </button>
+                <a href="#" class="navbar-brand">
+                    <img src="images/logo.png" alt="logo">
+                </a>
+                <nav>
+                    <ul class="navbar-nav">
+                        <li>
+                            <a href="#" class="navbar-link">خانه</a>
+                        </li>
+                        <li><a href="#category" class="navbar-link">دسته بندی</a></li>
+                        <li>
+                            <a href="#live" class="navbar-link indicator">پخش زنده</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="navbar-actions">
+                        <form action="" class="navbar-form">
+                            <input
+                             type="text"
+                             name="search"
+                             placeholder="دنبال چی  می گردی ؟..."
+                             class="navbar-form-search"
+                            />
+                            <button class="navbar-form-btn">
+                               <ion-icon name="search-outline"></ion-icon>
+                            </button>
+                            <button class="navbar-form-close">
+                              <ion-icon name="close-circle-outline"></ion-icon>
+                            </button>
+                            <button class="navbar-search-close">
+                             <ion-icon name="close-outline"></ion-icon>
+                            </button>
+
+                            
+                        </form>
+                        <button class="navbar-search-btn">
+                             <ion-icon name="search"></ion-icon>
+                            </button>
+
+                        <a href="#" class="navbar-signin">
+                                <span>وروود</span>
+                                <ion-icon name="log-in-outline"></ion-icon>
+                            </a>
+                 </div>
+            </div>
+        </header>
+        <main>
+            <section  class="banner">
+                <div class="banner-card">
+                    <img src="images/train Dream.jpg" alt="train Dream">
+                    <div class="card-content">
+                        <div class="card-info">
+                            <div class="genre">
+                                <ion-icon name="film-outline"></ion-icon>
+                                <span>درام</span>
+                            </div>
+                            <div class="year">
+                                <ion-icon name="calendar-outline"></ion-icon>
+                                <span>2025</span>
+                            </div>
+                            <div class="duration">
+                                <ion-icon name="time-outline"></ion-icon>
+                                <span>1h 42min</span>
+                            </div>
+                            <div class="quality">4k</div>
+                        </div>
+                         <h2 class="card-title">قطار رویاها</h2>
+                    </div>
+                </div>
+            </section>
+
+            <section class="movies">
+                <div class="filter-bar">
+                    <div class="filter-dropdowns">
+                        <select name="zhanr" class="zhanr" >
+                            <option value="all zhanrs">همه ی ژانرها</option>
+                            <option value="action">اکشن</option>
+                            <option value="adventurer">ماجراجویی</option>
+                            <option value="animal">حیوانات</option>
+                            <option value="animation">انیمیشن</option>
+                            <option value="biography">کودک</option>
+                            <option value="drama">درام</option>
+                            <option value="fantasy">فانتزی</option>
+                            <option value="horror">ترسناک</option>
+                            <option value="scifi">علمی-تخیلی</option>
+                            <option value="war">جنگی</option>
+                        </select>
+                        <select name="year" class="year">
+                            <option value="all years"> همه ی سال ها</option>
+                            <option value="2024">2025</option>
+                            <option value="2020-2023">2020-2024</option>
+                            <option value="2010-2019">2010-2019</option>
+                            <option value="2000-2009">2000-2009</option>
+                            <option value="1980-1999">1980-1999</option>
+                        </select> 
+                    </div>
+                    <div class="filter-radios">
+                        <input type="radio" name="input"  id="featured" checked />
+                        <label for="featured"> ویژه</label>
+                        <input type="radio" name="input" id="popular" />
+                        <label for="popular"> محبوب</label>
+                        <input type="radio" name="input" id="newest" />
+                        <label for="newest"> جدیدترین</label>
+                        <div class="checked-radio-bg"></div>
+                    </div>
+
+                </div>
+                <div class="movies-grid">
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img 
+                            src="images/movies/red-notice.jpg"
+                             alt="وضعیت قرمز"
+                             class="card-img"
+                             />
+                             
+                            <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">"وضعیت قرمز</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/ کمدی</span>
+                                <span class="year">2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/spider-men.jpg"
+                             alt="مرد عنکبوتی"\
+                             class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">مرد عنکبوتی:بازگشت به خانه</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/ ماجراجویی</span>
+                                <span class="year">2017</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img 
+                            src="images/movies/eternals.jpg"
+                             alt="ماتریکس"
+                             class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">ماتریکس:رستاخیزها</h3>
+                            <div class="card-info">
+                                <span class="zhanr">علمی-تخیلی/اکشن</span>
+                                <span class="year">2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                             <img 
+                            src="images/movies/matrix.jpg" 
+                            alt="اترنالز"
+                            class="card-img"
+                            />
+                           <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">اترنالز</h3>
+                            <div class="card-info">
+                                <span class="zhanr">ماجراجویی/اکشن</span>
+                                <span class="year">2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img 
+                            src="images/movies/dune.jpg" 
+                            alt="تلماسه"
+                            class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">تلماسه:بخش اول</h3>
+                            <div class="card-info">
+                                <span class="zhanr">علمی-تخیلی/ماجراجویی</span>
+                                <span class="year">2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img 
+                            src="images/movies/1917.jpg"
+                             alt="1917"
+                             class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">1917</h3>
+                            <div class="card-info">
+                                <span class="zhanr">جنگی/درام</span>
+                                <span class="year">2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/shang-chi.jpg" 
+                             alt="شانگ چی"
+                             class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">شانگ چی وافسانه ده حلقه</h3>
+                            <div class="card-info">
+                                <span class="zhanr">فانتزی/اکشن</span>
+                                <span class="year">2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/casino-royale.jpg"
+                              alt="کازینو رویال"
+                              class="card-img"
+                            />
+                            <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">کازینورویال</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/ماجراجویی</span>
+                                <span class="year">2006</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/dark-knight.jpg" 
+                             alt="شوالیه تاریکی"
+                             class="card-img"
+                            />
+                            <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">شوالیه تاریکی</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/ماجراجویی</span>
+                                <span class="year">2008</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/panther.jpg"
+                              alt="پلنگ سیاه"\
+                              class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">پلنگ سیاه</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/ماجراجویی</span>
+                                <span class="year">2018</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img 
+                            src="images/movies/venom.jpg" 
+                            alt="ونوم"
+                            class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">ونوم</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/ماجراجویی</span>
+                                <span class="year">2018</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/LOTR.jpg"
+                              alt="ارباب حلقه ها"
+                              class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">ارباب حلقه ها:بازگشت پادشاه</h3>
+                            <div class="card-info">
+                                <span class="zhanr">فانتزی/ماجراجویی</span>
+                                <span class="year">2003</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/saving-private-ryan.jpg"
+                              alt="نجات سربازان"
+                              class="card-img"
+                            />
+                            <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">نجات سربازان رایان</h3>
+                            <div class="card-info">
+                                <span class="zhanr">جنگی/اکشن</span>
+                                <span class="year">1998</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img 
+                            src="images/movies/interstaller.jpg" 
+                            alt="میان ستاره ای"
+                            class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">میان ستاره ای</h3>
+                            <div class="card-info">
+                                <span class="zhanr">علمی-تخیلی/ماجراجویی</span>
+                                <span class="year">2014</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img 
+                            src="images/movies/gladiator.jpg" 
+                            alt="گلادیاتور"
+                            class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">گلادیاتور</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/ماجراجویی</span>
+                                <span class="year">2000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/the king speech.jpg" 
+                             alt="سخنرانی پادشاه"
+                            class="card-img"
+                             />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>8</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">سخنرانی پادشاه</h3>
+                            <div class="card-info">
+                                <span class="zhanr">درام/تاریخی</span>
+                                <span class="year">2010</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/ww84.jpg"
+                              alt="تروآ "
+                              class="card-img"
+                            />
+                             <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>7.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">تروآ </h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/حماسی</span>
+                                <span class="year">2004</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movies-card">
+                        <div class="card-head">
+                            <img
+                             src="images/movies/captain-marvel.jpg"
+                              alt="کاپیتان مارول"
+                              class="card-img"
+                            />
+                            <div class="card-overlay">
+                            <div class="bookmark">
+                                <ion-icon
+                                 name="bookmark-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                            </div>
+
+                            <div class="rating">
+                                <ion-icon
+                                 name="star-outline"
+                                 role="img"
+                                 class="md hydrated"
+                                 ></ion-icon>
+                                 <span>6.3</span>
+                            </div>
+                            <div class="play">
+                                <ion-icon name="play-circle-outline"></ion-icon>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">کاپیتان مارول</h3>
+                            <div class="card-info">
+                                <span class="zhanr">اکشن/علمی-تخیلی</span>
+                                <span class="year">2019</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="load-more"> نمایش بیشتر</button>
+            </section>
+
+            <section class="category" id="category">
+                <h2 class="section-heading"> دسته بندی </h2>
+                <div class="category-grid">
+                    <div class="category-card">
+                        <img src="images/action.jpg" alt="action">
+
+                        <div class="name">اکشن</div>
+                        <div class="total">100</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="images/comedy.jpg" alt="action">
+
+                        <div class="name">کمدی</div>
+                        <div class="total">50</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="images/hayajanangiz.jpg" alt="action">
+
+                        <div class="name">هیجان انگیز</div>
+                        <div class="total">20</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="images/horror.jpg" alt="action">
+
+                        <div class="name">وحشت</div>
+                        <div class="total">80</div>
+                    </div>
+                      <div class="category-card">
+                        <img src="images/anime.jpg"action">
+
+                        <div class="name">انیمیشن</div>
+                        <div class="total">100</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="images/deram.jpg" alt="action">
+
+                        <div class="name">درام</div>
+                        <div class="total">100</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="images/varzeshi.jpg" alt="action">
+
+                        <div class="name">ورزشی</div>
+                        <div class="total">100</div>
+                    </div>
+                    <div class="category-card">
+                        <img src="images/biougrafi.jpg" alt="action">
+
+                        <div class="name">بیوگرافی</div>
+                        <div class="total">100</div>
+                    </div>
+                    
+                </div>
+            </section>
+            
+            <section class="live" id="live">
+                <h2 class="section-heading"> برنامه های زنده </h2>
+                <div class="live-grid">
+                    <div class="live-card">
+                        <div class="card-head">
+                         <img src="images/planet.jpg" alt="planetearth" />
+                        <div class="live-badge">زنده</div>
+                        <div class="total-viewers">305k بیننده</div>
+                        <div class="play">
+                           <ion-icon name="play-circle-outline"></ion-icon>
+                        </div>
+                     </div>
+                     <div class="card-body">
+                        <img src="images/bbcamerica.jpg" alt="bbcamerica" />
+                        <h3 class="card-title">
+                            سیاره زمین II
+                            <br>
+                            فصل 1 - جزایر
+                        </h3>
+                      </div>
+                     </div>   
+                       <div class="live-card">
+                        <div class="card-head">
+                         <img src="images/got.jpg" alt="baziye taj o takht" />
+                        <div class="live-badge">زنده</div>
+                        <div class="total-viewers">1.7M بیننده</div>
+                        <div class="play">
+                           <ion-icon name="play-circle-outline"></ion-icon>
+                        </div>
+                     </div>
+                     <div class="card-body">
+                        <img src="images/HBO-Logo-square.jpg" alt="HBO-Logo" />
+                        <h3 class="card-title">
+                           بازی تاج وتخت
+                            <br>
+                            فصل 5 - رقص اژدهایان
+                        </h3>
+                      </div>
+                     </div>   
+                       <div class="live-card">
+                        <div class="card-head">
+                         <img src="images/vikins.jpg" alt="vikins" />
+                        <div class="live-badge">زنده</div>
+                        <div class="total-viewers">450k بیننده</div>
+                        <div class="play">
+                           <ion-icon name="play-circle-outline"></ion-icon>
+                        </div>
+                     </div>
+                     <div class="card-body">
+                        <img src="images/HBO-Logo-square.jpg" alt="HBO-Logo" />
+                        <h3 class="card-title">
+                           وایکینگ‌ها
+                            <br>
+                            فصل 4 - آنچه توانست باشد
+                        </h3>
+                       </div>   
+                     </div>      
+                    </div>
+                </div>
+            </section>
+        </main>
+
+
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="logo">
+                    <p class="des">
+                        هنر هفتم ,منبع بهترین فیلم ها و سریالها
+                    </p>
+
+                    <div class="social-link">
+                        <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-tiktok"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <h4 class="link-heading">هنرهفتم</h4> 
+                        <li class="link-item"><a href="#">درباره ی ما</a></li>
+                        <li class="link-item"><a href="#">پروفایل من</a></li>
+                        <li class="link-item"><a href="#">خرید اشتراک</a></li>
+                        <li class="link-item"><a href="#">تماس با ما</a></li>
+                    </ul>
+                     <ul>
+                        <h4 class="link-heading">مرور</h4>
+                        <li class="link-item"><a href="#">تلویزیون زنده</a></li>
+                        <li class="link-item"><a href="#">اخبارزنده</a></li>
+                        <li class="link-item"><a href="#">ورزش زنده</a></li>
+                        <li class="link-item"><a href="#">کانال کودک</a></li>
+                    </ul>
+                     <ul>
+                        <h4 class="link-heading">محتوای ما</h4>
+                        <li class="link-item"><a href="#">سریال ها</a></li>
+                        <li class="link-item"><a href="#">فیلم ها</a></li>
+                        <li class="link-item"><a href="#">کودک</a></li>
+                        <li class="link-item"><a href="#">مستند</a></li>
+                    </ul>
+                     <ul>
+                        <h4 class="link-heading">راهنما</h4>
+                        <li class="link-item"><a href="#">شرایط مصرف اینترنت</a></li>
+                        <li class="link-item"><a href="#">قوانین</a></li>
+                        <li class="link-item"><a href="#">سوالات متداول</a></li>
+                        <li class="link-item"><a href="#">تخفیفات</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <div class="copyright">
+                    <p>هنرهفتم, پاییزوزمستان1404 - کلیه حقوق مادی و معنوی این سایت محفوظ است</p>
+                </div>
+                <div class="wrapper">
+                    <a href="#">حریم خصوصی</a>
+                    <a href="#">قوانین وشرایط</a>
+                </div>
+            </div>
+
+        </footer>
+    </div>
+<br><br><br><br><br><bcr><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js">
+</script>
+<script src="app.js"></script>
+</body>
+</html>
